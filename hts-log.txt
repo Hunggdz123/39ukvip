@@ -1,0 +1,12 @@
+HTTrack3.52-0 launched on Fri, 25 Dec 2026 18:53:13 at https://ontop11.com/
+("C:\Program Files\WinHTTrack\httrack.exe" https://ontop11.com/ -O C:\e39ontop -w -s0 -%! -%v -s0 )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+18:53:13	Warning: 	* security warning: !!! BYPASSING SECURITY LIMITS - MONITOR THIS SESSION WITH EXTREME CARE !!!
+
+HTTrack Website Copier/3.52-0 mirror complete in 5 seconds : 19 links scanned, 19 files written (204606 bytes overall), 18 files updated [178189 bytes received at 35637 bytes/sec], 48643 bytes transferred using HTTP compression in 5 files, ratio 40%, 9.5 requests per connection
+(No errors, 1 warnings, 1 messages)

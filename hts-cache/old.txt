@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+18:52:11	12077/12077	---MCZ	200	added ('OK')	text/html	date:Tue,%2015%20Dec%202026%2010:06:36%20GMT	https://ontop11.com/	./ontop11.com/index.html	(from )
+18:52:11	3941/3941	---MCZ	200	added ('OK')	text/html	date:Tue,%2015%20Dec%202026%2010:06:36%20GMT	https://ontop11.com/robots.txt		(from )
